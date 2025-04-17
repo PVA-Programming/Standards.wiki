@@ -3,8 +3,8 @@
 
 ---
 
-## 🖥️ Dispense Screen
-![Manual Mode Dispense Screen](Standards/images/DispenseScreen1.png "Dispense Screen - Manual Mode Interface")
+## Dispense Screen
+![Dispense Screen](Standards/images/DispenseScreen1.png)
 
 1. **Dispense Rate**  
    a. Dispense rates for each pump.
