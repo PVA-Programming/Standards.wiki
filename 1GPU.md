@@ -1,10 +1,10 @@
-# 🛠️ 1GPU Guide
+# 1GPU Guide
 
 This guide outlines Setup on the 1GPU system.
 
 ---
 
-## 📊 Pressure Ranges
+## Pressure Ranges
 
 |                       | **Ram Down Pressure (psi)** | **Material Pressure (psi)** |
 |-----------------------|-----------------------------|------------------------------|
