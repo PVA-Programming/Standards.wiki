@@ -1,5 +1,5 @@
 
-# PVA Tech Note: Servo Metering Rod (SMR) – Manual Mode
+# Manual Mode
 
 ---
 
