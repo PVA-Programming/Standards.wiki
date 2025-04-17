@@ -5,7 +5,7 @@
 ---
 
 ## Ready Mode – Standalone System Screen
-
+![SMR ReadyMode](https://github.com/Rwinne/Standards/blob/main/images/SMR_ReadyMode1.png)
 1. **Supply / Status**  
    - Shows status of each side’s material supply.  
    - Press to switch to Status Tab.
@@ -42,7 +42,7 @@
 ---
 
 ## Ready Mode – Integrated System Screen
-
+![SMR ReadyMode](https://github.com/Rwinne/Standards/blob/main/images/SMR_ReadyMode2.png)
 1. **Supply / Status**  
    - Shows each side’s supply status.  
    - Press to switch to Status Tab:  
@@ -61,7 +61,7 @@
 ---
 
 ## Ready Mode – SMR Pump
-
+![SMR ReadyMode](https://github.com/Rwinne/Standards/blob/main/images/SMR_ReadyMode3.png)
 1. **Servo Metering Rod**  
    - Shows remaining material amount (calculated using OEM settings and encoder position)  
    - Shows process pressure inside pumps
@@ -69,6 +69,8 @@
 ---
 
 ## Ready Mode – Pail Pump Supply
+![SMR ReadyMode](https://github.com/Rwinne/Standards/blob/main/images/SMR_ReadyMode4.png)
+![SMR ReadyMode](https://github.com/Rwinne/Standards/blob/main/images/SMR_ReadyMode5.png)
 
 1. **Material Weight Scale**  
    - Displays remaining weight and supply pressure
@@ -80,7 +82,8 @@
 ---
 
 ## Ready Mode – Tank Supply
-
+![SMR ReadyMode](https://github.com/Rwinne/Standards/blob/main/images/SMR_ReadyMode6.png)
+![SMR ReadyMode](https://github.com/Rwinne/Standards/blob/main/images/SMR_ReadyMode7.png)
 1. **Material Weight Scale**  
    - Displays remaining weight and supply pressure
 
@@ -91,7 +94,7 @@
 ---
 
 ## Ready Mode – Cartridge Supply
-
+![SMR ReadyMode](https://github.com/Rwinne/Standards/blob/main/images/SMR_ReadyMode8.png)
 1. **Digital Low Level Only**  
    - Shows material OK/Empty via proximity sensor  
    - Displays material pressure  
@@ -100,7 +103,7 @@
 ---
 
 ## Ready Mode – Workbench
-
+![SMR ReadyMode](https://github.com/Rwinne/Standards/blob/main/images/SMR_ReadyMode9.png)
 1. **Workbench Recipe**  
    - Currently loaded recipe
 
