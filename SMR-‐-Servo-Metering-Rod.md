@@ -4,7 +4,7 @@
 ---
 
 ## 🖥️ Dispense Screen
-![Alt Text](images/Dispense Screen 1.png)
+![Alt Text](images/DispenseScreen1.png)
 
 1. **Dispense Rate**  
    a. Dispense rates for each pump.
