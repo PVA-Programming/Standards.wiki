@@ -33,8 +33,8 @@
 
 ---
 
-## 🔧 Pump Tab
-
+## Pump Tab
+![Pump Screen](https://github.com/Rwinne/Standards/blob/main/images/PumpTab.png)
 1. **Pump Enable**  
    a. Check to enable pump for dispense.
 
@@ -49,8 +49,8 @@
 
 ---
 
-## 🔩 Pressure Tab
-
+## Pressure Tab
+![Pressure Screen](https://github.com/Rwinne/Standards/blob/main/images/PressureTab.png)
 1. **Process Pressure**  
    a. Current material pressure at process transducer.
 
@@ -73,8 +73,8 @@
 
 ---
 
-## 🧪 Level Tab (Digital Supply Sensors)
-
+## Level Tab (Digital Supply Sensors)
+![Level Tab](https://github.com/Rwinne/Standards/blob/main/images/LevelTabDigital.png)
 1. **Pump Level**  
    a. Material remaining before refill is required.
 
@@ -86,8 +86,8 @@
 
 ---
 
-## 🧪 Level Tab (Non-Digital Sensors)
-
+## Level Tab (Non-Digital Sensors)
+![Level Tab](https://github.com/Rwinne/Standards/blob/main/images/LevelTabNonDigital.png)
 1. **Pump Level**  
    a. Material remaining before refill is required.
 
@@ -107,7 +107,7 @@
 
 ---
 
-## 🧯 Material Screen – General
+## Material Screen – General
 
 1. **Material Supply Functions**  
    a. View levels, degas, agitation, set pressure.  
@@ -116,7 +116,7 @@
 ---
 
 ## 🧯 Material Screen – Tanks
-
+![Material Screen](https://github.com/Rwinne/Standards/blob/main/images/MaterialScreenTanks.png)
 1. **Pump Status Message**  
    a. Current pump side status.
 
@@ -137,8 +137,8 @@
 
 ---
 
-## 🧯 Material Screen – Pail Pumps
-
+## Material Screen – Pail Pumps
+![Material Screen](https://github.com/Rwinne/Standards/blob/main/images/MaterialScreenPailPumps.png)
 1. **Pump Status Message**
 
 2. **Target Supply Pressure**
@@ -149,8 +149,8 @@
 
 ---
 
-## 🧯 Material Screen – Servo Cartridges
-
+## Material Screen – Servo Cartridges
+![Material Screen](https://github.com/Rwinne/Standards/blob/main/images/MaterialScreenCartridges.png)
 1. **Pump Status Message**
 
 2. **Unload / Load**  
@@ -167,21 +167,21 @@
 
 ---
 
-## 🧯 Material Screen – Pneumatic Cartridges
-
+## Material Screen – Pneumatic Cartridges
+![Material Screen](https://github.com/Rwinne/Standards/blob/main/images/MaterialScreenPneumaticCartridges.png)
 Same as Servo Cartridges with **Retract** and **Extend** instead of Load/Unload.
 
 ---
 
 ## 🧰 IO Screen – Local
-
+![IO Screen](https://github.com/Rwinne/Standards/blob/main/images/IOScreenLocal.png)
 1. **Outputs** – Digital output statuses  
 2. **Inputs** – Digital input statuses
 
 ---
 
 ## 🧰 IO Screen – Pump Specific IO
-
+![IO Screen](https://github.com/Rwinne/Standards/blob/main/images/IOScreenPump.png)
 1. **Outputs**  
    a. Based on Supply type  
    b. Tank: Agitator, Degas Valve, Vent Valve
@@ -193,7 +193,7 @@ Same as Servo Cartridges with **Retract** and **Extend** instead of Load/Unload.
 ---
 
 ## 🧰 IO Screen – Remote IO
-
+![IO Screen](https://github.com/Rwinne/Standards/blob/main/images/IOScreenRemote.png)
 1. **Remote Outputs**  
    - Ready  
    - Cycle Complete  
@@ -209,7 +209,7 @@ Same as Servo Cartridges with **Retract** and **Extend** instead of Load/Unload.
 ---
 
 ## 🧰 IO Screen – Workbench IO
-
+![IO Screen](https://github.com/Rwinne/Standards/blob/main/images/IOScreenWorkbench.png)
 1. **Outputs**  
    - Valve  
    - Red LED  
@@ -223,8 +223,8 @@ Same as Servo Cartridges with **Retract** and **Extend** instead of Load/Unload.
 
 ---
 
-## 💨 Valve Screen
-
+## Valve Screen
+![Valve Screen](https://github.com/Rwinne/Standards/blob/main/images/Valve.png)
 1. **Valve Toggle**  
    a. Manual valve open/close
 
