@@ -4,7 +4,7 @@
 ---
 
 ## 🖥️ Dispense Screen
-![Alt Text](images/DispenseScreen1.png)
+![Dispense Screen showing manual mode options](images/dispense_screen_1.png "Dispense Screen - Manual Mode")
 
 1. **Dispense Rate**  
    a. Dispense rates for each pump.
