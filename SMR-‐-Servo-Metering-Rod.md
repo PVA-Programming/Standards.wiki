@@ -115,7 +115,7 @@
 
 ---
 
-## 🧯 Material Screen – Tanks
+## Material Screen – Tanks
 ![Material Screen](https://github.com/Rwinne/Standards/blob/main/images/MaterialScreenTanks.png)
 1. **Pump Status Message**  
    a. Current pump side status.
@@ -173,14 +173,14 @@ Same as Servo Cartridges with **Retract** and **Extend** instead of Load/Unload.
 
 ---
 
-## 🧰 IO Screen – Local
+## IO Screen – Local
 ![IO Screen](https://github.com/Rwinne/Standards/blob/main/images/IOScreenLocal.png)
 1. **Outputs** – Digital output statuses  
 2. **Inputs** – Digital input statuses
 
 ---
 
-## 🧰 IO Screen – Pump Specific IO
+## IO Screen – Pump Specific IO
 ![IO Screen](https://github.com/Rwinne/Standards/blob/main/images/IOScreenPump.png)
 1. **Outputs**  
    a. Based on Supply type  
@@ -192,7 +192,7 @@ Same as Servo Cartridges with **Retract** and **Extend** instead of Load/Unload.
 
 ---
 
-## 🧰 IO Screen – Remote IO
+## IO Screen – Remote IO
 ![IO Screen](https://github.com/Rwinne/Standards/blob/main/images/IOScreenRemote.png)
 1. **Remote Outputs**  
    - Ready  
@@ -208,7 +208,7 @@ Same as Servo Cartridges with **Retract** and **Extend** instead of Load/Unload.
 
 ---
 
-## 🧰 IO Screen – Workbench IO
+## IO Screen – Workbench IO
 ![IO Screen](https://github.com/Rwinne/Standards/blob/main/images/IOScreenWorkbench.png)
 1. **Outputs**  
    - Valve  
