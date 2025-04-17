@@ -1,10 +1,10 @@
 
-# 🧪 PVA Tech Note: Servo Metering Rod (SMR) – Manual Mode
+# PVA Tech Note: Servo Metering Rod (SMR) – Manual Mode
 
 ---
 
 ## Dispense Screen
-![Dispense Screen](Standards/images/DispenseScreen1.png)
+![Dispense Screen](https://github.com/Rwinne/Standards/blob/main/images/DispenseScreen1.png)
 
 1. **Dispense Rate**  
    a. Dispense rates for each pump.
