@@ -150,7 +150,7 @@
 ---
 
 ## Material Screen – Servo Cartridges
-![Material Screen](https://github.com/Rwinne/Standards/blob/main/images/MaterialScreenCartridges.png)
+![Material Screen](https://github.com/Rwinne/Standards/blob/main/images/MaterialScreenCartridge.png)
 1. **Pump Status Message**
 
 2. **Unload / Load**  
@@ -168,7 +168,7 @@
 ---
 
 ## Material Screen – Pneumatic Cartridges
-![Material Screen](https://github.com/Rwinne/Standards/blob/main/images/MaterialScreenPneumaticCartridges.png)
+![Material Screen](https://github.com/Rwinne/Standards/blob/main/images/MaterialScreenPneumaticCartridge.png)
 Same as Servo Cartridges with **Retract** and **Extend** instead of Load/Unload.
 
 ---
