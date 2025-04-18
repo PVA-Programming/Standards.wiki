@@ -1,4 +1,4 @@
-# AUTO PURGE SOLVENT  
+# Auto Solvent Refill
 **Revision: C**
 ## Revision History
 
