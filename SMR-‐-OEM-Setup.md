@@ -273,7 +273,7 @@ To set it:
 ### Material Dispense Settings
 
 ---
-
+![SMR ‐ OEM Setup](https://github.com/Rwinne/Standards/blob/main/images/SMR_OEM_Setup25.png)
 #### 1. Standalone System
 
 | Setting                     | Description                                                                 | Default     |
@@ -298,6 +298,7 @@ To set it:
 
 #### 2. Integrated System
 
+![SMR ‐ OEM Setup](https://github.com/Rwinne/Standards/blob/main/images/SMR_OEM_Setup26.png)
 | Setting                     | Description                                                                 | Default     |
 |-----------------------------|-----------------------------------------------------------------------------|-------------|
 | Local Valve                 | Enables local valve use on SMR (separate from platform)                     | Disabled    |
@@ -307,6 +308,7 @@ To set it:
 
 ## System IO
 
+![SMR ‐ OEM Setup](https://github.com/Rwinne/Standards/blob/main/images/SMR_OEM_Setup27.png)
 > Note: Some IO points also appear on the Workbench page.  
 > - **Inputs/Outputs Page** = SMR main cabinet  
 > - **Workbench Page** = Workbench-specific IO  
@@ -324,10 +326,12 @@ To set it:
 
 - Standard digital outputs displayed per cabinet configuration
 
+![SMR ‐ OEM Setup](https://github.com/Rwinne/Standards/blob/main/images/SMR_OEM_Setup28.png)
 ---
 
 ### Analog
 
+![SMR ‐ OEM Setup](https://github.com/Rwinne/Standards/blob/main/images/SMR_OEM_Setup29.png)
 #### Analog Inputs
 - Raw fields show the current voltage reading  
 - Max value (`32767`) typically means no sensor connected (floating input)  
@@ -342,6 +346,7 @@ To set it:
 ---
 
 ### Analog Calibration
+![SMR ‐ OEM Setup](https://github.com/Rwinne/Standards/blob/main/images/SMR_OEM_Setup30.png)
 
 | Field                      | Description                                                                 |
 |---------------------------|-----------------------------------------------------------------------------|
