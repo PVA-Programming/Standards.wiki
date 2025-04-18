@@ -17,6 +17,13 @@
 - **HIGH**: `EMPTY`  
 - **LOW**: `'FULL'` → **ERROR**
 
+### Sensor Dial Configuration
+
+- **Dial 1 (Top):** Sensitivity  
+- **Dial 2 (Bottom):** NO/NC → Should be set to **NC**
+
+![Solvent Refill](https://github.com/Rwinne/Standards/blob/main/images/SolventRefill1.JPG)
+![Solvent Refill](https://github.com/Rwinne/Standards/blob/main/images/SolventRefill2.JPG)
 ---
 
 ### Cup Sensor (PNP NO)  
@@ -25,7 +32,8 @@
 - **OFF**: `EMPTY`  
 - **ON**: `'OVERFLOW'` → **ERROR**
 
-
+![Solvent Refill](https://github.com/Rwinne/Standards/blob/main/images/SolventRefill3.JPG)
+![Solvent Refill](https://github.com/Rwinne/Standards/blob/main/images/SolventRefill4.JPG)
 ---
 
 ## Manual Mode
@@ -77,11 +85,3 @@
 - Once cups are cleaned or checked:
   - Retest sensor by clicking **OK**
   - If not tripped, return to normal machine functionality
-
-![Solvent Refill](https://github.com/Rwinne/Standards/blob/main/images/SolventRefill1.JPG)
-
-![Solvent Refill](https://github.com/Rwinne/Standards/blob/main/images/SolventRefill2.JPG)
-
-![Solvent Refill](https://github.com/Rwinne/Standards/blob/main/images/SolventRefill3.JPG)
-
-![Solvent Refill](https://github.com/Rwinne/Standards/blob/main/images/SolventRefill4.JPG)
