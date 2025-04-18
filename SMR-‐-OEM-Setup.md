@@ -14,6 +14,8 @@
    - Example: `10000011` → Hardware ID: 3, CAN Enabled
    - Bits are in reverse order: Dipswitch 8 = ID-Bit0
 
+![SMR ‐ OEM Setup](https://github.com/Rwinne/Standards/blob/main/images/SMR_OEM_Setup1.png)
+
 2. **Verify CAN/TML Switch**
    - Dipswitch 1: CANopen Enable → **ON for all drives**
 
@@ -63,13 +65,27 @@
 3. **Open Kollmorgen WorkBench**
    - Recommended version: `2.7.0.5821`
 
+![SMR ‐ OEM Setup](https://github.com/Rwinne/Standards/blob/main/images/SMR_OEM_Setup2.png)
+
 4. **Load and Connect**
    - Open local project file
+
+![SMR ‐ OEM Setup](https://github.com/Rwinne/Standards/blob/main/images/SMR_OEM_Setup3.png)
    - In the **Motion** menu, select `Amp 1`
+
+![SMR ‐ OEM Setup](https://github.com/Rwinne/Standards/blob/main/images/SMR_OEM_Setup4.png)
    - Under **Physical Device**, click `Browse` to detect drives
+
+![SMR ‐ OEM Setup](https://github.com/Rwinne/Standards/blob/main/images/SMR_OEM_Setup5.png)
    - Select the correct drive and press `OK`
      - *Note: IP/Name may differ from saved project*
+
+![SMR ‐ OEM Setup](https://github.com/Rwinne/Standards/blob/main/images/SMR_OEM_Setup6.png)
    - Press **Connect**
+
+![SMR ‐ OEM Setup](https://github.com/Rwinne/Standards/blob/main/images/SMR_OEM_Setup7.png)
+
+![SMR ‐ OEM Setup](https://github.com/Rwinne/Standards/blob/main/images/SMR_OEM_Setup8.png)
 
 5. **Parameter Sync**
    - If prompted, choose **Download** option and press `OK`
@@ -89,10 +105,12 @@
 
 ### 1. Connect to PLC – USB Cable
 
+![SMR ‐ OEM Setup](https://github.com/Rwinne/Standards/blob/main/images/SMR_OEM_Setup9.png)
 - Connect USB cable from PC to the PLC
 - In UniLogic, click **‘PC - PLC Communication’** under the **‘PLC’** menu to verify connection
 - The PLC should appear in the list if connected properly
 
+![SMR ‐ OEM Setup](https://github.com/Rwinne/Standards/blob/main/images/SMR_OEM_Setup10.png)
 ---
 
 ### 2. UniLogic Software Download
@@ -114,13 +132,18 @@ This will:
 - After downloading the main program:
   - Scroll to the bottom of the **Solution Explorer**
   - Select `Recipe Table`
+
+![SMR ‐ OEM Setup](https://github.com/Rwinne/Standards/blob/main/images/SMR_OEM_Setup11.png)
   - Then go to `Data Tables` → **Write All DT values to PLC**
+
+![SMR ‐ OEM Setup](https://github.com/Rwinne/Standards/blob/main/images/SMR_OEM_Setup12.png)
 
 This loads default values into all dispense recipes.
 
 - Then select `Workbench Table` in the Solution Explorer and repeat
   - *Note: Only required if the system is standalone and includes a workbench table*
 
+![SMR ‐ OEM Setup](https://github.com/Rwinne/Standards/blob/main/images/SMR_OEM_Setup13.png)
 ---
 
 ## Set PLC Real Time Clock (RTC)
@@ -131,12 +154,14 @@ This loads default values into all dispense recipes.
 - Click the **Unistream Management** icon
 - Select **‘Set RTC’** from the dropdown
 
+![SMR ‐ OEM Setup](https://github.com/Rwinne/Standards/blob/main/images/SMR_OEM_Setup14.png)
 ## User Login and Entering OEM Setup
 
 ### 1. Logging in as OEM User
 
 - Press the **Login** button on the Home screen
 - In the popup list, tap the **blank field at the top** and manually enter the username
+![SMR ‐ OEM Setup](https://github.com/Rwinne/Standards/blob/main/images/SMR_OEM_Setup15.png)
 
 #### OEM User
 - **Username:** PVA  
@@ -157,21 +182,27 @@ This loads default values into all dispense recipes.
 
 - Once logged in, the **OEM access** button will appear in the bottom-left corner of the Home screen
 
+![SMR ‐ OEM Setup](https://github.com/Rwinne/Standards/blob/main/images/SMR_OEM_Setup16.png)
 ## Accessing UniApps Menu
 
 1. **Ensure you're logged in as an OEM user**
 2. **Press and hold** the top-right corner of the HMI screen
 3. When a dropdown appears, tap **‘UniApps’** to enter the system menu
 
+![SMR ‐ OEM Setup](https://github.com/Rwinne/Standards/blob/main/images/SMR_OEM_Setup17.png)
+![SMR ‐ OEM Setup](https://github.com/Rwinne/Standards/blob/main/images/SMR_OEM_Setup18.png)
 ## Exiting UniApps Menu
 
 1. While in UniApps, **press and hold** the top-right corner of the HMI screen
 2. When the dropdown appears, tap **‘UserApp’** to return to the main program
 
+![SMR ‐ OEM Setup](https://github.com/Rwinne/Standards/blob/main/images/SMR_OEM_Setup19.png)
+![SMR ‐ OEM Setup](https://github.com/Rwinne/Standards/blob/main/images/SMR_OEM_Setup20.png)
 ## OEM Settings
 
 ### Dispense Pump Selection: Servo Metering Rod (SMR)
 
+![SMR ‐ OEM Setup](https://github.com/Rwinne/Standards/blob/main/images/SMR_OEM_Setup21.png)
 | Setting                     | Description                                                                 | Default     |
 |-----------------------------|-----------------------------------------------------------------------------|-------------|
 | Gearbox Ratio               | Ratio between motor and ballscrew                                           | 1.68:1      |
@@ -206,6 +237,7 @@ To set it:
 
 #### 1. Tank Supply
 
+![SMR ‐ OEM Setup](https://github.com/Rwinne/Standards/blob/main/images/SMR_OEM_Setup22.png)
 | Setting                | Description                                                                                  | Default   |
 |------------------------|----------------------------------------------------------------------------------------------|-----------|
 | PSI Feedback           | Enables material tank pressure feedback                                                     | Disabled  |
@@ -219,6 +251,7 @@ To set it:
 
 #### 2. Cartridge Supply
 
+![SMR ‐ OEM Setup](https://github.com/Rwinne/Standards/blob/main/images/SMR_OEM_Setup23.png)
 | Setting                | Description                                                                                  | Default   |
 |------------------------|----------------------------------------------------------------------------------------------|-----------|
 | PSI Feedback           | Enables material pressure feedback                                                           | Disabled  |
@@ -228,6 +261,7 @@ To set it:
 
 #### 3. Pail Pump Supply
 
+![SMR ‐ OEM Setup](https://github.com/Rwinne/Standards/blob/main/images/SMR_OEM_Setup24.png)
 | Setting                | Description                                                                                  | Default   |
 |------------------------|----------------------------------------------------------------------------------------------|-----------|
 | PSI Feedback           | Enables material tank pressure feedback                                                     | Disabled  |
