@@ -371,8 +371,10 @@ If your system includes a workbench:
 - Some IO (e.g., sensors or triggers) may appear under the **Workbench Page** as well as the **Inputs/Outputs Page**
 - These are physically tied to the **workbench cabinet**, not the SMR main cabinet
 
+![SMR ‐ OEM Setup](https://github.com/Rwinne/Standards/blob/main/images/SMR_OEM_Setup31.png)
 ## OEM Settings / Troubleshooting
 
+![SMR ‐ OEM Setup](https://github.com/Rwinne/Standards/blob/main/images/SMR_OEM_Setup32.png)
 ---
 
 ### 1. Fluid Delivery Names
@@ -396,6 +398,7 @@ If your system includes a workbench:
 
 #### B&R Connection Status
 
+![SMR ‐ OEM Setup](https://github.com/Rwinne/Standards/blob/main/images/SMR_OEM_Setup33.png)
 | Label            | Meaning                                                                  |
 |------------------|---------------------------------------------------------------------------|
 | B&R: Pass        | Count increases continuously when comms are active                       |
@@ -434,6 +437,7 @@ If your system includes a workbench:
 
 > GSE scale indicators are set up the same way as on Portal systems.
 
+![SMR ‐ OEM Setup](https://github.com/Rwinne/Standards/blob/main/images/SMR_OEM_Setup34.png)
 ---
 
 ### Scale Data Overview
@@ -459,6 +463,7 @@ If your system includes a workbench:
 
 ## CANopen Network Communication (Technosoft Drives)
 
+![SMR ‐ OEM Setup](https://github.com/Rwinne/Standards/blob/main/images/SMR_OEM_Setup35.png)
 ---
 
 ### SDO Test Messages
@@ -482,6 +487,7 @@ If your system includes a workbench:
   - Mode of operations
 - Updated in real time from each Technosoft node
 
+![SMR ‐ OEM Setup](https://github.com/Rwinne/Standards/blob/main/images/SMR_OEM_Setup36.png)
 ---
 
 ### CAN Sniffer
@@ -495,6 +501,7 @@ If your system includes a workbench:
 
 > ✅ Always switch to **Disabled** after troubleshooting to avoid data overhead
 
+![SMR ‐ OEM Setup](https://github.com/Rwinne/Standards/blob/main/images/SMR_OEM_Setup37.png)
 ## Faults and Alarms
 
 ---
@@ -528,16 +535,3 @@ It is delivered on the express condition that it not be used, disclosed, or repr
 for any reason without prior written consent of **Precision Valve & Automation, Inc.**
 
 ---
----
-
-## Notice
-
-This document, including the information contained herein, is the property of **Precision Valve & Automation, Inc.**  
-It is considered **confidential and proprietary information**.
-
-It is delivered on the express condition that it not be used, disclosed, or reproduced in whole or in part,  
-for any reason without prior written consent of **Precision Valve & Automation, Inc.**
-
----
-
-
