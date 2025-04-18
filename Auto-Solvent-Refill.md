@@ -32,6 +32,9 @@
 - **OFF**: `EMPTY`  
 - **ON**: `'OVERFLOW'` → **ERROR**
 
+### Cup Sensor Configuration
+
+- **Dial :** Sensitivity  
 ![Solvent Refill](https://github.com/Rwinne/Standards/blob/main/images/SolventRefill3.JPG)
 ![Solvent Refill](https://github.com/Rwinne/Standards/blob/main/images/SolventRefill4.JPG)
 ---
