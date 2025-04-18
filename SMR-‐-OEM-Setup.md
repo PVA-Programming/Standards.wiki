@@ -4,29 +4,6 @@
 
 ---
 
-## Index Links
-
-### Hardware Configuration
-- Download PLC Project
-- Download Drive Program
-- User Login and Entering OEM Setup
-- Accessing UniApps Menu
-- Exiting UniApps Menu
-
-### OEM Settings
-- Dispense Pump Selection
-- Material Supply Type
-- Material Dispense Settings
-- System IO
-- OEM Settings / Troubleshooting
-  - Fluid Delivery / Pump Names
-  - Modbus
-    - B&R IO
-    - Remote System
-  - Serial RS232 - Scales
-  - CAN
-    - Technosoft Drives
-
 ## Hardware Configuration
 
 ### Download Drive Program(s) – Technosoft
