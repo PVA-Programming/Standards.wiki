@@ -77,3 +77,11 @@
 - Once cups are cleaned or checked:
   - Retest sensor by clicking **OK**
   - If not tripped, return to normal machine functionality
+
+![Solvent Refill](https://github.com/Rwinne/Standards/blob/main/images/SolventRefill1.JPG)
+
+![Solvent Refill](https://github.com/Rwinne/Standards/blob/main/images/SolventRefill2.JPG)
+
+![Solvent Refill](https://github.com/Rwinne/Standards/blob/main/images/SolventRefill3.JPG)
+
+![Solvent Refill](https://github.com/Rwinne/Standards/blob/main/images/SolventRefill4.JPG)
