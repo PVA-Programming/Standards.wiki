@@ -364,7 +364,180 @@ To set it:
 
 ---
 
-Next up: **Workbench IO** and **OEM Settings / Troubleshooting** (Pump Names, Modbus, CAN, and more). Say *ready* to continue!
+## Workbench
 
+If your system includes a workbench:
+
+- Some IO (e.g., sensors or triggers) may appear under the **Workbench Page** as well as the **Inputs/Outputs Page**
+- These are physically tied to the **workbench cabinet**, not the SMR main cabinet
+
+## OEM Settings / Troubleshooting
+
+---
+
+### 1. Fluid Delivery Names
+
+| Field             | Description                                                                 |
+|-------------------|-----------------------------------------------------------------------------|
+| PumpA / PumpB     | Default material side labels                                                |
+| Rename Option     | Editable; updates all labels on the SMR HMI                                |
+| Max Characters    | 8 characters                                                                |
+| Note              | Should be renamed before system shipment                                    |
+
+---
+
+### 2. Factory Reset
+
+- Unlock with **Lock/Unlock** icon  
+- Press individual reset buttons to:
+  - Reset Pump A settings
+  - Reset Pump B settings
+  - Reset OEM system defaults
+
+#### B&R Connection Status
+
+| Label            | Meaning                                                                  |
+|------------------|---------------------------------------------------------------------------|
+| B&R: Pass        | Count increases continuously when comms are active                       |
+| B&R: Fail        | Value > 0 = dropped/missing packets                                      |
+| Status           | - Connected and OK <br> - Not Connected <br> - Connected but command error |
+
+#### IO Tests
+- **EStop test**: Press/release to verify signal seen by PLC
+
+#### Remote System Connection (PLC Slave)
+
+| Label            | Meaning                                                                 |
+|------------------|--------------------------------------------------------------------------|
+| PLC Slave: Pass  | Count increases during remote Modbus communication                      |
+| PLC Slave: Fail  | Value > 0 = dropped/missing packets                                     |
+| Clients          | Should be 1 when Portal is connected                                    |
+| Indexes          | View Modbus values being exchanged with remote system                   |
+
+#### Modbus Registers & Coils for Remote Access
+
+**Registers**
+- Recipe Index
+- Error Index
+- State Index
+- Material Level L
+- Material Level R
+
+**Coils**
+- Preload Enable
+- Material Level Low L / R
+- Material Level Empty L / R
+
+> For full mapping, see: **SMR – Remote Modbus.docx**
+
+## Weight Scales Communication
+
+> GSE scale indicators are set up the same way as on Portal systems.
+
+---
+
+### Scale Data Overview
+
+| Field            | Description                                                                 |
+|------------------|------------------------------------------------------------------------------|
+| Rx Length        | Should always be 17 characters (received string length)                      |
+| Weight Value     | Parsed numeric value of received weight string                               |
+| Weight String    | 7-character parsed weight string                                              |
+| Units String     | 3-character unit field (e.g., `"kg"`, `"lb"`, with leading space)            |
+| Raw String       | Full unparsed string as received from the scale                              |
+
+---
+
+### Units Control
+
+- Tap `kg` or `lb` radio buttons to send a **simulated keypress** to the scale
+- Weight will update on:
+  - Scale indicator
+  - HMI screen
+
+> ⚠️ If the system is a **Slave**, unit selection is disabled and follows the string received from the scale.
+
+## CANopen Network Communication (Technosoft Drives)
+
+---
+
+### SDO Test Messages
+
+| Field                 | Description                                                                 |
+|------------------------|----------------------------------------------------------------------------|
+| Value (INT/UINT)       | Choose the appropriate numeric value type (some SDOs require one or the other) |
+| Function Enable        | Must be checked to manually send SDO commands                               |
+| Send                   | Sends a **write request** to the selected node                              |
+| Receive                | Sends a **read request** and displays returned value in the Value field     |
+
+> 📘 SDO Format details: See `Technosoft_CANopen_Manual.pdf`
+
+---
+
+### PDO Messages (Read-Only)
+
+- Displays:
+  - Status words
+  - Encoder positions
+  - Mode of operations
+- Updated in real time from each Technosoft node
+
+---
+
+### CAN Sniffer
+
+| Mode                 | Logs...                                             |
+|----------------------|-----------------------------------------------------|
+| Tx/Rx Enabled        | All messages on CANopen network                     |
+| Rx Enabled           | Only messages **from** Technosoft drives            |
+| Tx Enabled           | Only messages **to** Technosoft drives              |
+| Disabled             | No logging (recommended when not troubleshooting)   |
+
+> ✅ Always switch to **Disabled** after troubleshooting to avoid data overhead
+
+## Faults and Alarms
+
+---
+
+### Fault Bypass
+
+| Field         | Description                                                                 |
+|---------------|------------------------------------------------------------------------------|
+| Fault Bypass  | Disables **all fault logic** in the system                                   |
+| Usage Note    | For troubleshooting only — use with caution                                  |
+| Auto Reset    | This setting is **automatically disabled on power cycle**                   |
+
+---
+
+### Status
+
+- Displays current **active alarms** in the system
+- Useful for identifying:
+  - Over pressure
+  - Torque faults
+  - Timeout issues (preload, unload, refill)
+  - Communication faults
+---
+
+## Notice
+
+This document, including the information contained herein, is the property of **Precision Valve & Automation, Inc.**  
+It is considered **confidential and proprietary information**.
+
+It is delivered on the express condition that it not be used, disclosed, or reproduced in whole or in part,  
+for any reason without prior written consent of **Precision Valve & Automation, Inc.**
+
+---
+---
+
+## Notice
+
+This document, including the information contained herein, is the property of **Precision Valve & Automation, Inc.**  
+It is considered **confidential and proprietary information**.
+
+It is delivered on the express condition that it not be used, disclosed, or reproduced in whole or in part,  
+for any reason without prior written consent of **Precision Valve & Automation, Inc.**
+
+---
 
 
