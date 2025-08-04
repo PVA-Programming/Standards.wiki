@@ -1,4 +1,4 @@
-# SMR – Ready Mode  
+Ready Mode  
 **PVA Tech Note**  
 **Servo Metering Rod (SMR) – Ready Mode**  
 
