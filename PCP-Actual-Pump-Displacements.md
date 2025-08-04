@@ -1,0 +1,57 @@
+# Taeha PCP "Actual" Pump Displacements  
+**Date:** 8/28/2024  
+**Provided by:** John Park at Taeha
+
+---
+
+## Displacement Table (ml/rev)
+
+ROTOR     | STATOR | 005     | 015     | 050     | 150A    | 1500    | 2000    | 500     | 1000    | 1500A   | 1500    | 2000A   | 2000    | 5000    | 10K | 15K
+----------|--------|---------|---------|---------|---------|---------|---------|---------|---------|---------|---------|---------|---------|---------|-----|-----
+SS        | FF     | 0.00560 | 0.01705 | 0.04342 | 0.17584 | 1.73190 | 2.93484 | 0.43201 | 0.97587 | 1.51736 | 1.73190 | 2.93484 |         | 5.6     |     |
+          | FE     | ×       | 0.01485 | 0.03985 | 0.17484 | 1.55404 | 2.05804 | 0.40340 | 0.92690 | 1.36796 |         |         |         | 6.0     |     |
+          | EP     | ×       | 0.01600 | 0.04088 | 0.17483 | ×       | ×       | 0.41383 | 0.90884 | ×       |         |         |         |         |     |
+TC        | FF     | ×       | 0.01072 | 0.03958 | 0.15368 | ×       | ×       | 0.38773 | 0.89034 | 1.47799 |         |         |         | 5.1     |     |
+          | FE     | ×       | 0.00974 | 0.03903 | 0.17822 | ×       | ×       | 0.34102 | 0.79086 | 1.33086 | 1.57406 | 1.93656 |         | 5.8     |     |
+          | EP     | ×       | 0.00972 | 0.03921 | 0.17731 | ×       | ×       | 0.36874 | 0.84082 | 1.44275 | 1.62850 | 2.23626 | 2.40560 | 6.0     |     |
+PP        | FF     | 0.00622 | 0.01731 | 0.04601 | ×       | ×       | ×       | ×       | ×       | ×       | ×       | ×       | ×       |         |     |
+ZC        | FE     | ×       | ×       | ×       | 0.17120 | ×       | ×       | ×       | ×       | ×       | ×       | ×       | ×       |         |     |
+          | EP     | ×       | ×       | ×       | 0.17069 | ×       | ×       | ×       | ×       | ×       | ×       | ×       | ×       |         |     |
+
+---
+
+## Stator Legend
+
+Legend | Rubber Compound                   | Description                                                              | Use
+-------|-----------------------------------|-------------------------------------------------------------------------|--------------------------------------------------------------------------------------------
+FF     | FFKM perfluoroelastomer           | aka "Kalrez" – use for chemical resistance to solvents                 | Standard on Taeha stainless steel rotor PCP & PDP models
+FE     | FEPM tetrafluoroethylene + propylene | Best wear resistance, good solvent compatibility                    | Standard on Taeha carbide rotor PCP & PDP models
+EP     | EPDM ethylene propylene           | Good wear resistance, must check for solvent compatibility             | Alternative for Taeha carbide rotor PCP & PDP when FEPM is not available or recommended
+
+---
+
+## Speed and Motor Encoder Info
+
+### Stainless Steel (SS) Rotor
+
+Size  | Max Rotor Speed (RPM) | Counts Per Rotor Rev
+------|------------------------|-----------------------
+005   | 100                    | 126277
+015   | 100                    | 126277
+050   | 100                    | 126277
+150   | 100                    | 155520
+150A  | 100                    | 155520
+500   | 100                    | 155520
+1000  | 100                    | 155520
+
+### Tungsten Carbide (TC) Rotor
+
+Size  | Max Rotor Speed (RPM) | Counts Per Rotor Rev
+------|------------------------|-----------------------
+005   | 10                     | 126277
+015   | 10                     | 126277
+050   | 10                     | 126277
+150   | 10                     | 155520
+150A  | 10                     | 155520
+500   | 10                     | 155520
+1000  | 10                     | 155520
