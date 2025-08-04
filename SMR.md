@@ -447,9 +447,8 @@ Same as Servo Cartridges with **Retract** and **Extend** instead of Load/Unload.
   - Contact **Debug** for hardware-related support.
 ![Transducer Page](https://github.com/Rwinne/Standards/blob/main/images/TransducerPage2.png)
 
-# PVA Tech Note
 
-## SMR - OEM Setup – Hardware Configuration and OEM Settings
+# OEM Setup
 
 ---
 
