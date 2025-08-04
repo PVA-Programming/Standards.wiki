@@ -150,7 +150,8 @@ When AutoCycle is run for the first time:
 - → Increase pressure by 5% of 10 psi = 0.5 psi → next shot at 10.5 psi
 
 ---
-![Shot Scale Image 1](../../images/Shot%20Scale/Picture1.png)
-![Shot Scale Image 3](../../images/Shot%20Scale/Picture3.png)
-![Shot Scale Image 4](../../images/Shot%20Scale/Picture4.png)
-![Shot Scale Image 5](../../images/Shot%20Scale/Picture5.png)
+![Shot Scale - Picture 1](https://github.com/Rwinne/Standards/blob/main/images/Shot%20Scale/Picture1.png?raw=true)
+![Shot Scale - Picture 3](https://github.com/Rwinne/Standards/blob/main/images/Shot%20Scale/Picture3.png?raw=true)
+![Shot Scale - Picture 4](https://github.com/Rwinne/Standards/blob/main/images/Shot%20Scale/Picture4.png?raw=true)
+![Shot Scale - Picture 5](https://github.com/Rwinne/Standards/blob/main/images/Shot%20Scale/Picture5.png?raw=true)
+
