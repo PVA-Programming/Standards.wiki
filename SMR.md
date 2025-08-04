@@ -1,7 +1,5 @@
-#Ready Mode  
-**PVA Tech Note**  
-**Servo Metering Rod (SMR) – Ready Mode**  
-
+---
+# Ready Mode
 ---
 
 ## Ready Mode – Standalone System Screen
