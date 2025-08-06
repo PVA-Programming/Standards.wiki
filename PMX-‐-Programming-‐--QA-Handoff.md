@@ -33,11 +33,11 @@ reading.
 
   - When turning a PMX machine over to QA, include a note in the email with the following format:
 
-```
-PMX Programming complete, ready for QA.  
-Custom Code that was added:  
-- List 'None' if no custom code was created.
-```
+   ```
+   PMX Programming complete, ready for QA.  
+   Custom Code that was added:  
+   - List 'None' if no custom code was created.
+   ```
 
   - Be sure to clearly describe any non-standard features or logic to help QA identify potential high-risk areas. 
 
