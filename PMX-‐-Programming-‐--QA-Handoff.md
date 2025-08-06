@@ -12,8 +12,6 @@ This document outlines the current expectations for programming tasks to be comp
      - Create a sub-offset in the Machine/Robot tab and link it to the valve’s rotary. Then, go to the Machine/Coordinates tab, enable the valve's rotary, and teach the sub-offset location.
 
 ## **Test Process Requirements**
-   - Test path must be written using the test board **PCB-015 Rev C**.
-     - (Note: Six of these boards are on order for shared use between departments.)
   - Must include **all features** programmed into the machine:
     - Fiducial checks
     - Laser Height Sensors (LHS)
@@ -24,6 +22,9 @@ This document outlines the current expectations for programming tasks to be comp
          - If a card exists in the **Start Pressure Monitor** lane, but **not** in the **End Pressure Monitor** lane, the system will continue to monitor the 
          - This is not inherently wrong, but it’s important for QA and programming teams to be aware of this behavior.
 reading.
+
+   - Test path must be written using the test board **PCB-015 Rev C**.
+     - (Note: Six of these boards are on order for shared use between departments.)
     - **Reference Image**
       - The default image for the test boards is attached for programming reference.
 
