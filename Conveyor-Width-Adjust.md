@@ -37,6 +37,5 @@ In General, Configure the **Conveyor Width Adjust** range using the **actual mec
 
 ## ⚠️ Notes
 - Anything **under 50 mm** or **over 500mm** must be **custom spec’d**.
-- All conveyor width ranges should reflect **true full travel** unless stated otherwise.
 - If you cannot reach the Spec'd Range Contact Engineering ASAP.
 
