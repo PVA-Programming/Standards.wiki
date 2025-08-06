@@ -10,10 +10,12 @@ This document outlines the current expectations for programming tasks to be comp
 ---
 
 ## Programming Responsibilities (Pre-QA Handoff)
-
+- **System Setup**
+   - Sub Tools
+     - Create a sub-offset in the Machine/Robot tab and link it to the valve’s rotary. Then, go to the Machine/Coordinates tab, enable the valve's rotary, and teach the sub-offset location. This needs 
 - **Test Process Requirements**
-     - Test path must be written using the test board **PCB-015 Rev C**.
-       - (Note: Six of these boards are on order for shared use between departments.)
+   - Test path must be written using the test board **PCB-015 Rev C**.
+     - (Note: Six of these boards are on order for shared use between departments.)
   - Must include **all features** programmed into the machine:
     - Fiducial checks
     - Laser Height Sensors (LHS)
@@ -27,8 +29,17 @@ reading.
     - **Reference Image**
       - The default image for the test boards is attached for programming reference.
 
-- **Turnover Email**
-  - Must contain a description of all **custom features** not part of standard Product Development (PD) code.
+- **Turnover Email** 
+
+  - When turning a PMX machine over to QA, include a note in the email with the following format:
+
+```
+PMX Programming complete, ready for QA.  
+Custom Code that was added:  
+- List 'None' if no custom code was created.
+```
+
+  - Be sure to clearly describe any non-standard features or logic to help QA identify potential high-risk areas. 
 
 ## **Bug Reporting**
   - If a PMX bug is discovered:
