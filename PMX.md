@@ -1,8 +1,5 @@
 # PMX Machine Programming & QA Handoff Expectations
-
-### Last Updated: August 7, 2024  
 **Document Authors:** Cory McKinney, Ethan Scime, Ryan Winne  
-**Distribution:** Programming & QA Teams
 
 ---
 
@@ -23,6 +20,12 @@ This document outlines the current expectations for programming tasks to be comp
     - Fiducial checks
     - Laser Height Sensors (LHS)
     - Custom-programmed features
+- **Gauge & Low Level Monitoring**
+  - All gauges and low-level sensors must have a card added to both the **Start Pressure Monitor** and **Low Level** lanes.
+- **End Pressure Monitor Lane Awareness**
+  - If a card exists in the **Start Pressure Monitor** lane, but **not** in the **End Pressure Monitor** lane, the system will continue to monitor the 
+    - This is not inherently wrong, but it’s important for QA and programming teams to be aware of this behavior.
+reading.
 
 - **Turnover Email**
   - Must contain a description of all **custom features** not part of standard Product Development (PD) code.
@@ -34,19 +37,6 @@ This document outlines the current expectations for programming tasks to be comp
 
 - **Reference Image**
   - The default image for the test boards is attached for programming reference.
-
----
-
-## Additional QA Notes (Added 8/7/2024)
-
-- **Gauge & Low Level Monitoring**
-  - All gauges and low-level sensors must have a card added to both the **Start Pressure Monitor** and **Low Level** lanes.
-
-- **End Pressure Monitor Lane Awareness**
-  - If a card exists in the **Start Pressure Monitor** lane, but **not** in the **End Pressure Monitor** lane, the system will continue to monitor the reading.
-    - This is not inherently wrong, but it’s important for QA and programming teams to be aware of this behavior.
-
----
 
 ## Contacts for PMX-Related Questions
 
