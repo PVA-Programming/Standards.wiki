@@ -9,7 +9,7 @@ This document outlines the current expectations for programming tasks to be comp
 
 ## **System Setup**
    - Sub Tools
-     - Create a sub-offset in the Machine/Robot tab and link it to the valve’s rotary. Then, go to the Machine/Coordinates tab, enable the valve's rotary, and teach the sub-offset location. This needs 
+     - Create a sub-offset in the Machine/Robot tab and link it to the valve’s rotary. Then, go to the Machine/Coordinates tab, enable the valve's rotary, and teach the sub-offset location.
 
 ## **Test Process Requirements**
    - Test path must be written using the test board **PCB-015 Rev C**.
