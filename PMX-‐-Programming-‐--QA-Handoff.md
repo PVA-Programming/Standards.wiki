@@ -1,4 +1,4 @@
-# PMX Machine Programming & QA Handoff Expectations
+## PMX Machine Programming & QA Handoff Expectations
 **Document Authors:** Cory McKinney, Ethan Scime, Ryan Winne  
 
 ---
