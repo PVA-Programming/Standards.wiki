@@ -1,11 +1,11 @@
 # Conveyor Width Adjust – Range Limit Guidelines
 
-## ✅ General Rule
+## General Rule
 In General, Configure the **Conveyor Width Adjust** range using the **actual mechanical travel limits** of the system — not just the spec range.
 
 ---
 
-## 📏 How to Set Range Limits
+## How to Set Range Limits
 
 - **Maximum Width**  
   Use the **maximum actual travel** the conveyor can reach.  
@@ -17,25 +17,25 @@ In General, Configure the **Conveyor Width Adjust** range using the **actual mec
 
 ---
 
-## 🔄 Spec vs. Actual Range
+## Spec vs. Actual Range
 
 - If the **spec range is within the actual mechanical limits**, use the **full mechanical range** instead of limiting it to the spec.  
 
   **Example:**  
   - Spec range: 50–475 mm  
   - Actual travel: 50–550 mm  
-  ✅ Use: **50–500 mm** (limit to max allowable unless otherwise custom).
+  Use: **50–500 mm** (limit to max allowable unless otherwise custom).
 
 - If the **machine cannot reach the full 50-500**, use the **maximum available travel** that still falls within the spec.  
 
   **Example:**  
   - Spec range: 100–250 mm  
   - Machine reach: 100–450 mm  
-  ✅ Use: **100–450 mm**
+  Use: **100–450 mm**
 
 ---
 
-## ⚠️ Notes
+## Notes
 - Anything **under 50 mm** or **over 500mm** must be **custom spec’d**.
 - If you cannot reach the Spec'd Range Contact Engineering ASAP.
 
