@@ -8,8 +8,15 @@ This document outlines the current expectations for programming tasks to be comp
 # Programming Responsibilities
 
 ## **System Setup**
-   - Sub Tools
-     - Create a sub-offset in the Machine/Robot tab and link it to the valve’s rotary. Then, go to the Machine/Coordinates tab, enable the valve's rotary, and teach the sub-offset location.
+### Sub Tools
+1. Navigate to the **Configuration > Machine** tab, then select the **Robot** tab.
+2. In the **Tools** section, select your tool.
+3. In the **Sub Offsets** section, click the ➕ (plus) icon to add a new sub-offset.
+4. Select an available **Output** for the new sub-offset.
+5. Rename the new sub-offset to `Valve Rotary`.
+6. Go to the **Coordinates** page.
+7. Select your tool and rotate it to the correct sub-tool orientation.
+8. Teach this position by aligning Tool to the ➕ on the **Calibration Plate**.
 
 ## **Test Process Requirements**
   - Must include **all features** programmed into the machine:
