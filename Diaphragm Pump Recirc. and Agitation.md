@@ -1,11 +1,11 @@
 # Diaphragm Pump Recirculation and Agitation
-**Revision: B**
+**Document Revision: A**
 ## Revision History
 
 | REV LEVEL | REV DESCRIPTION                                             | DATE        | INITIALS |
 |-----------|-------------------------------------------------------------|-------------|----------|
-| A         | ORIGINAL MODULE FROM LIGH7444 A1752                         | N/A         | MT       |
-| B         | OVERHAUL OF MODULE AND DOCUMENTATION           S            | 8/11/2025   | JBS      |
+| -         | TRANSPOSED FROM CODE MODULE FROM LIGH7444 A1752             | N/A         | N/A      |
+| A         | OVERHAUL OF CODE MODULE AND DOCUMENTATION                   | 8/11/2025   | JBS      |
 
 ---
 
@@ -89,61 +89,41 @@
 
 ---
 
-## Manual Mode
+### Recirc. and Agitation Settings
 
-- Includes controls for 'Recirc. & Agitation'
--- 
+- Material Agitator Controls
+  - Toggle for 'Off' / 'On During Recirculation' modes
 
----
-
-## Auto Mode
-
-- Adjustable time field (0.1s – 15s) to run timed solvent flush  
-- Set default value to 1s? (if applicable)  
-- Perform timed fill after valves purge  
-- Add delay to both sensor triggers  
-  - i.e., if sensor is tripped for >1s, trigger an error
+- Material Recirculation Controls
+  - Toggle for 'Enable' / 'Disable' modes
+  - Adjustable 'Recirculation Duration' field (0.1 min. to 300 min.) controls how long a [Recirc. and Agitation Operation](#recirc-and-agitation-operation) runs
+  - Adjustable 'Recirculation Frequency' field (0.5 min. to 300 min.) controls how the minimum amount of time that has to elapse between [Recirc. and Agitation Operations](#recirc-and-agitation-operation)
 
 ---
 
-## Error Checking
+### Recirc. and Agitation Operation
 
-### Bottle Sensor
-- Check status before purge cycle is run  
-- Check status before dispense program is run  
-- If sensor is tripped, **STOP** and trigger **ERROR**
+Running a recirc. and agitation operation turns off the SMEMA for the duration, toggles the outputs for the diaphragm pump and both ball valves to `HIGH`, and displays the countdown message: `Recirculating Material! Time Remaining: ##:## Press CONTINUE to Stop`
 
-### Cup Overflow Sensor
-- Check status before purge cycle is run  
-- Check status before dispense program is run  
-- If sensor is tripped, **STOP** and trigger **ERROR**
+This operation blocks all other operations until it finishes or the operator cancels the operation. Clicking CONTINUE will stop the operation and display the warning message `WARNING: Operator denied timed recirculation. Timer has been reset.`
 
 ---
 
-## Actions Upon Error
-
-### Bottle Full Error
-**Message:** "Solvent reservoir full. Remove drain bottle and empty."
-
-- Ensure electronic solenoid is turned **OFF** (no flow)  
-- Once bottle is emptied by user:
-  - Retest sensor by clicking **OK**
-  - If not tripped, return to normal machine functionality
-
----
-
-### Cup Sensor Error
-**Message:** "Suspected overflow/obstruction in drain line detected. Check and clean purge cups as required."
-
-- Ensure electronic solenoid is turned **OFF** (no flow)  
-- Once cups are cleaned or checked:
-  - Retest sensor by clicking **OK**
-  - If not tripped, return to normal machine functionality
-
-## Portal Systems
+## Programming Notes
 
 ### Manual Mode
-- Test1
 
-### Setup Mode
-- Test2
+Standalone controls for 'Recirc. and Agitation':
+- Single-press button to begin a [recirc. and agitation operation](#recirc-and-agitation-operation)
+  - Displays message `Enable recirculation in Setup to manually recirculate.` if disabled in Setup
+  - Runs timed recirculation (and agitation if enabled)
+- Adjustable duration field (0.1 min. - 300 min.) for running timed recirc.
+- Toggle button for enabling/disabling the agitator
+- Single-press 'Apply to Auto' button that applies duration and agitator settings to Auto Mode
+  - Displays message `Recirculation Duration Saved to Setup Tree!` when clicked
+
+### Auto and Cycle-Stop Modes
+
+Leaving the equipment idle in these modes results in a [recirc. and agitation operation](#recirc-and-agitation-operation) dependent on [settings](#recirc-and-agitation-settings).
+
+### Further information can be found on the [Programming Standards Wiki](https://github.com/PVA-Programming/Standards/wiki)
