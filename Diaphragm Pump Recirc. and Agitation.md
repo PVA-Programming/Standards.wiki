@@ -126,4 +126,4 @@ Standalone controls for 'Recirc. and Agitation':
 
 Leaving the equipment idle in these modes results in a [recirc. and agitation operation](#recirc-and-agitation-operation) dependent on [settings](#recirc-and-agitation-settings).
 
-### Further information can be found on the [Programming Standards Wiki](https://github.com/PVA-Programming/Standards/wiki)
+### Further information can be found on the [Programming Standards Wiki](https://github.com/PVA-Programming/Standards/wiki/Diaphragm-Pump-Recirc.-and-Agitation)
