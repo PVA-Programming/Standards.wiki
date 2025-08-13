@@ -23,7 +23,7 @@ Standalone controls for 'Recirc. and Agitation':
 
 ### Auto and Cycle-Stop Modes
 
-Leaving the equipment idle in these modes results in a [recirc. and agitation operation](#recirc-and-agitation-operation) dependent on [global settings](#recirc-and-agitation-settings).
+Leaving the equipment idle in these modes results in a [recirc. and agitation operation](#recirc-and-agitation-operation) dependent on [global settings](#recirc-and-agitation-global-settings).
 
 ### Detailed information is available on the [Programming Standards Wiki](https://github.com/PVA-Programming/Standards/wiki/Diaphragm-Pump-Recirc.-and-Agitation)
 
