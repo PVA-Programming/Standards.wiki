@@ -42,7 +42,7 @@ Leaving the equipment idle in these modes results in a [recirc. and agitation op
     <td><img src="https://raw.githubusercontent.com/wiki/PVA-Programming/Standards/Recirculation%20Bypass%20Valve.jpg" style="width: 100%;"/></td>
     <td><img src="https://raw.githubusercontent.com/wiki/PVA-Programming/Standards/Diaphragm%20Pump.jpg" style="width: 100%;"/></td>
   </tr>
-    <td colspan="3" style="text-align: left; font-weight: bold;">Outputs</td>
+    <td colspan="3" style="width: 50%; text-align: left; font-weight: bold;">Outputs</td>
   <tr>
     <td>
       <ul>
@@ -100,16 +100,29 @@ Leaving the equipment idle in these modes results in a [recirc. and agitation op
 
 ## Agitation Components
 
-### Agitator
-
-N/A
-
-### Agitator VFD
-[DURAPulse GS10 Documentation](https://cdn.automationdirect.com/static/manuals/gs10m/gs10usermanual.html)
-
-#### Drive Output
-- ***HIGH***: `AGITATE`
-- ***LOW***: `OFF`
+<table style="width: 30%;">
+  <tr>
+    <th style="font-size: 1.2em;">Agitator Motor</th>
+    <th style="font-size: 1.2em;">Agitator VFD</th>
+  </tr>
+  <tr>
+    <td><img src="Agitator Motor.jpg" style="width: 100%;"/></td>
+    <td><img src="Agitator VFD.jpg" style="width: 100%;"/></td>
+  </tr>
+    <td colspan="1" style="text-align: left; font-weight: bold;">Outputs</td>
+    <td colspan="1" style="text-align: left; font-weight: bold;">Documentation</td>
+  <tr>
+    <td>
+      <ul>
+        <li><b><i>HIGH</i></b>: <code>AGITATE</code></li>
+        <li><b><i>LOW</i></b>: <code>OFF</code></li>
+      </ul>
+    </td>
+    <td>
+      <a href="https://cdn.automationdirect.com/static/manuals/gs10m/gs10usermanual.html">DURAPulse GS10 Documentation
+    </td>
+  </tr>
+</table>
 
 ---
 
