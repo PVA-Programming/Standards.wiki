@@ -121,7 +121,7 @@ This operation blocks all other operations until it finishes or the operator can
 
 ---
 
-### Recirc. and Agitation Settings
+### Recirc. and Agitation Global Settings
 
 - Material Agitator Controls
   - Toggle for 'Off' / 'On During Recirculation' modes
