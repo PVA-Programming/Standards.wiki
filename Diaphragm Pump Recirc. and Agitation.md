@@ -38,9 +38,9 @@ Leaving the equipment idle in these modes results in a [recirc. and agitation op
     <th style="font-size: 1.2em;">Diaphragm Pump</th>
   </tr>
   <tr>
-    <td><img src="https://raw.githubusercontent.com/wiki/PVA-Programming/Standards/Recirculation%20Return%20Valve.jpg" style="width: 100%;"/></td>
-    <td><img src="https://raw.githubusercontent.com/wiki/PVA-Programming/Standards/Recirculation%20Bypass%20Valve.jpg" style="width: 100%;"/></td>
-    <td><img src="https://raw.githubusercontent.com/wiki/PVA-Programming/Standards/Diaphragm%20Pump.jpg" style="width: 100%;"/></td>
+    <td><img src="https://github.com/PVA-Programming/Standards/blob/main/images/Diaphragm%20Pump%20Recirculation%20and%20Agitation/Recirculation%20Return%20Valve.jpg?raw=true" style="width: 100%;"/></td>
+    <td><img src="https://github.com/PVA-Programming/Standards/blob/main/images/Diaphragm%20Pump%20Recirculation%20and%20Agitation/Recirculation%20Bypass%20Valve.jpg?raw=true" style="width: 100%;"/></td>
+    <td><img src="https://github.com/PVA-Programming/Standards/blob/main/images/Diaphragm%20Pump%20Recirculation%20and%20Agitation/Diaphragm%20Pump.jpg?raw=true" style="width: 100%;"/></td>
   </tr>
     <td colspan="3" style="width: 50%; text-align: left; font-weight: bold;">Outputs</td>
   <tr>
@@ -106,8 +106,8 @@ Leaving the equipment idle in these modes results in a [recirc. and agitation op
     <th style="font-size: 1.2em;">Agitator VFD</th>
   </tr>
   <tr>
-    <td><img src="Agitator Motor.jpg" style="width: 100%;"/></td>
-    <td><img src="Agitator VFD.jpg" style="width: 100%;"/></td>
+    <td><img src="https://github.com/PVA-Programming/Standards/blob/main/images/Diaphragm%20Pump%20Recirculation%20and%20Agitation/Agitator%20Motor.jpg?raw=true" style="width: 100%;"/></td>
+    <td><img src="https://github.com/PVA-Programming/Standards/blob/main/images/Diaphragm%20Pump%20Recirculation%20and%20Agitation/Agitator%20VFD.jpg?raw=true" style="width: 100%;"/></td>
   </tr>
     <td colspan="1" style="text-align: left; font-weight: bold;">Outputs</td>
     <td colspan="1" style="text-align: left; font-weight: bold;">Documentation</td>
