@@ -4,18 +4,38 @@
 
 | REV LEVEL | REV DESCRIPTION                                             | DATE        | INITIALS |
 |-----------|-------------------------------------------------------------|-------------|----------|
-| -         | TRANSPOSED FROM CODE MODULE FROM LIGH7444 A1752             | N/A         | N/A      |
-| A         | OVERHAUL OF CODE MODULE AND DOCUMENTATION                   | 8/11/2025   | JBS      |
+| -         | DIAPHRAGM PUMP RECIRC AND AGITATION FROM LIGH7444 A1752     | N/A         | N/A      |
+| A         | DOCUMENTATION OF FINAL CODE MODULE USED ON USCI7874 W8205   | 8/11/2025   | JBS      |
 
 ---
 
-## Recirculation
+## Programming Notes
 
-<table style="width: 75%;">
+### Manual Mode
+
+Standalone controls for 'Recirc. and Agitation':
+- Single-press button to begin a [recirc. and agitation operation](#recirc-and-agitation-operation)
+  - Displays message `Enable recirculation in Setup to manually recirculate.` if disabled in Setup
+- Adjustable duration field (0.1 min. - 300 min.) for running timed recirc.
+- Toggle button for enabling/disabling the agitator
+- Single-press 'Apply to Auto' button that applies duration and agitator settings to Auto Mode
+  - Displays message `Recirculation Duration Saved to Setup Tree!` when clicked
+
+### Auto and Cycle-Stop Modes
+
+Leaving the equipment idle in these modes results in a [recirc. and agitation operation](#recirc-and-agitation-operation) dependent on [global settings](#recirc-and-agitation-settings).
+
+### Detailed information is available on the [Programming Standards Wiki](https://github.com/PVA-Programming/Standards/wiki/Diaphragm-Pump-Recirc.-and-Agitation)
+
+---
+
+## Recirculation Components
+
+<table style="width: 50%;">
   <tr>
-    <th>Recirculation Return Valve</th>
-    <th>Recirculation Bypass Valve</th>
-    <th>Diaphragm Pump</th>
+    <th style="font-size: 1.2em;">Recirculation Return Valve</th>
+    <th style="font-size: 1.2em;">Recirculation Bypass Valve</th>
+    <th style="font-size: 1.2em;">Diaphragm Pump</th>
   </tr>
   <tr>
     <td><img src="Recirculation Return Valve.jpg" style="width: 100%;"/></td>
@@ -78,14 +98,26 @@
 ---
 -->
 
-## Agitation
+## Agitation Components
 
-### Agitator Drive
+### Agitator
+
+N/A
+
+### Agitator VFD
 [DURAPulse GS10 Documentation](https://cdn.automationdirect.com/static/manuals/gs10m/gs10usermanual.html)
 
 #### Drive Output
 - ***HIGH***: `AGITATE`
 - ***LOW***: `OFF`
+
+---
+
+### Recirc. and Agitation Operation
+
+Running this operation switches off the SMEMA for the duration, toggles the outputs for the diaphragm pump and both ball valves (and agitator if enabled) to `HIGH`, and displays the countdown message: `Recirculating Material! Time Remaining: ##:## Press CONTINUE to Stop`
+
+This operation blocks all other operations until it finishes or the operator cancels the operation. Clicking CONTINUE will stop the operation and display the warning message `WARNING: Operator denied timed recirculation. Timer has been reset.`
 
 ---
 
@@ -98,32 +130,3 @@
   - Toggle for 'Enable' / 'Disable' modes
   - Adjustable 'Recirculation Duration' field (0.1 min. to 300 min.) controls how long a [Recirc. and Agitation Operation](#recirc-and-agitation-operation) runs
   - Adjustable 'Recirculation Frequency' field (0.5 min. to 300 min.) controls how the minimum amount of time that has to elapse between [Recirc. and Agitation Operations](#recirc-and-agitation-operation)
-
----
-
-### Recirc. and Agitation Operation
-
-Running a recirc. and agitation operation turns off the SMEMA for the duration, toggles the outputs for the diaphragm pump and both ball valves to `HIGH`, and displays the countdown message: `Recirculating Material! Time Remaining: ##:## Press CONTINUE to Stop`
-
-This operation blocks all other operations until it finishes or the operator cancels the operation. Clicking CONTINUE will stop the operation and display the warning message `WARNING: Operator denied timed recirculation. Timer has been reset.`
-
----
-
-## Programming Notes
-
-### Manual Mode
-
-Standalone controls for 'Recirc. and Agitation':
-- Single-press button to begin a [recirc. and agitation operation](#recirc-and-agitation-operation)
-  - Displays message `Enable recirculation in Setup to manually recirculate.` if disabled in Setup
-  - Runs timed recirculation (and agitation if enabled)
-- Adjustable duration field (0.1 min. - 300 min.) for running timed recirc.
-- Toggle button for enabling/disabling the agitator
-- Single-press 'Apply to Auto' button that applies duration and agitator settings to Auto Mode
-  - Displays message `Recirculation Duration Saved to Setup Tree!` when clicked
-
-### Auto and Cycle-Stop Modes
-
-Leaving the equipment idle in these modes results in a [recirc. and agitation operation](#recirc-and-agitation-operation) dependent on [settings](#recirc-and-agitation-settings).
-
-### Detailed information is available on the [Programming Standards Wiki](https://github.com/PVA-Programming/Standards/wiki/Diaphragm-Pump-Recirc.-and-Agitation)
