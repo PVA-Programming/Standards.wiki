@@ -38,9 +38,9 @@ Leaving the equipment idle in these modes results in a [recirc. and agitation op
     <th style="font-size: 1.2em;">Diaphragm Pump</th>
   </tr>
   <tr>
-    <td><img src="Recirculation Return Valve.jpg" style="width: 100%;"/></td>
-    <td><img src="Recirculation Bypass Valve.jpg" style="width: 100%;"/></td>
-    <td><img src="Diaphragm Pump.jpg" style="width: 100%;"/></td>
+    <td><img src="https://raw.githubusercontent.com/wiki/PVA-Programming/Standards/Recirculation%20Return%20Valve.jpg" style="width: 100%;"/></td>
+    <td><img src="https://raw.githubusercontent.com/wiki/PVA-Programming/Standards/Recirculation%20Bypass%20Valve.jpg" style="width: 100%;"/></td>
+    <td><img src="https://raw.githubusercontent.com/wiki/PVA-Programming/Standards/Diaphragm%20Pump.jpg" style="width: 100%;"/></td>
   </tr>
     <td colspan="3" style="text-align: left; font-weight: bold;">Outputs</td>
   <tr>
