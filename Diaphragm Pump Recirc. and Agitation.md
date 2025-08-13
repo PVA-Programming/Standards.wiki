@@ -129,4 +129,4 @@ This operation blocks all other operations until it finishes or the operator can
 - Material Recirculation Controls
   - Toggle for 'Enable' / 'Disable' modes
   - Adjustable 'Recirculation Duration' field (0.1 min. to 300 min.) controls how long a [Recirc. and Agitation Operation](#recirc-and-agitation-operation) runs
-  - Adjustable 'Recirculation Frequency' field (0.5 min. to 300 min.) controls how the minimum amount of time that has to elapse between [Recirc. and Agitation Operations](#recirc-and-agitation-operation)
+  - Adjustable 'Recirculation Frequency' field (0.5 min. to 300 min.) controls the minimum amount of time that has to elapse between [Recirc. and Agitation Operations](#recirc-and-agitation-operation)
