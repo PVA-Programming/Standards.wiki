@@ -1,5 +1,5 @@
 # Diaphragm Pump Recirculation and Agitation
-**Document Revision: A**
+
 ## Revision History
 
 | REV LEVEL | REV DESCRIPTION                                             | DATE        | INITIALS |
@@ -14,6 +14,7 @@
 ### Manual Mode
 
 Standalone controls for 'Recirc. and Agitation':
+
 - Single-press button to begin a [recirc. and agitation operation](#recirc-and-agitation-operation)
   - Displays message `Enable recirculation in Setup to manually recirculate.` if disabled in Setup
 - Adjustable duration field (0.1 min. - 300 min.) for running timed recirc.
@@ -30,6 +31,15 @@ Leaving the equipment idle in these modes results in a [recirc. and agitation op
 ---
 
 ## Recirculation Components
+
+<!--
+| Recirculation Return Valve       | Recirculation Bypass Valve       | Diaphragm Pump                   |
+|----------------------------------|----------------------------------|----------------------------------|
+| ![Recirculation Return Valve](https://github.com/PVA-Programming/Standards/blob/main/images/Diaphragm%20Pump%20Recirculation%20and%20Agitation/Recirculation%20Return%20Valve.jpg?raw=true) | ![Recirculation Bypass Valve](https://github.com/PVA-Programming/Standards/blob/main/images/Diaphragm%20Pump%20Recirculation%20and%20Agitation/Recirculation%20Bypass%20Valve.jpg?raw=true) | ![Diaphragm Pump](https://github.com/PVA-Programming/Standards/blob/main/images/Diaphragm%20Pump%20Recirculation%20and%20Agitation/Diaphragm%20Pump.jpg?raw=true)
+| Outputs                          |
+| ***HIGH***: `OPEN`               | ***HIGH***: `RECIRC`             | ***HIGH***: `PUMP ON`            |
+| ***LOW***: `CLOSED`              | ***LOW***: `BYPASS`              | ***LOW***: `PUMP OFF`            |
+-->
 
 <table style="width: 50%;">
   <tr>
